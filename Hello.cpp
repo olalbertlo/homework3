@@ -2,5 +2,5 @@
 using namespace std;
 
 int main(){
-    cout << "Hello, Magic and Sword!" << "\n";
+    cout << "Hello Isekai!" << "\n";
 }
